@@ -1,2 +1,2 @@
 # e_rar
-A download aid to download rar things onto ubuntu and windows using php-cli.
+Installs Rar onto a system from within PHP-CLI. This is not Rar, just a download aid.
