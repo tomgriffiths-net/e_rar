@@ -14,8 +14,5 @@
     "minPhpVersion": "8.3.0",
     "operatingSystems": [],
     "architectures": [],
-    "globalName": "Rar downloader",
-    "description": "",
-    "globalDescription": "A download aid to download rar things onto ubuntu and windows using php-cli.",
-    "creationTime": 1796532288
+    "description": "A download aid to download rar things onto ubuntu and windows."
 }
